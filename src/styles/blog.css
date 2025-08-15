@@ -1,0 +1,147 @@
+/* src/styles/blog.css */
+
+/* --- Page Specific Variables --- */
+:root {
+  --accent-gold: #dbb17b;
+  --card-bg: #ffffff;
+  --card-shadow: 0 8px 30px rgba(0,0,0,0.07);
+  --text-dark: #333;
+  --text-muted: #6e6e6e;
+}
+
+/* --- Hero Banner --- */
+.blog-banner {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 140px 20px;
+}
+.blog-banner h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  text-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+.blog-banner p {
+  font-size: 1.15rem;
+  max-width: 650px;
+  margin: 1rem auto 0;
+  opacity: 0.9;
+}
+
+/* --- Filter Controls --- */
+.filter-controls {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.filter-btn {
+  background: transparent;
+  border: 1px solid #e0e0e0;
+  color: var(--text-muted);
+  padding: 0.6rem 1.5rem;
+  margin: 5px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.filter-btn:hover {
+  background-color: #f8f8f8;
+  border-color: #ccc;
+}
+.filter-btn.active-filter {
+  background-color: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: white;
+  box-shadow: 0 5px 15px rgba(219, 177, 123, 0.3);
+}
+
+/* --- Blog Card Design --- */
+.blog-grid {
+  /* This is a placeholder for Shuffle.js */
+}
+.blog-grid-item {
+  /* This helps with spacing in Shuffle.js */
+}
+.blog-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+.card-image-container {
+  overflow: hidden;
+  height: 220px;
+}
+.card-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.blog-card:hover .card-image-container img {
+  transform: scale(1.05);
+}
+.card-content {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+.card-category {
+  display: inline-block;
+  background-color: rgba(219, 177, 123, 0.15);
+  color: var(--accent-gold);
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: var(--text-dark);
+  font-weight: 700;
+  margin: 0;
+}
+.card-excerpt {
+  color: var(--text-muted);
+  margin: 0.75rem 0;
+  flex-grow: 1;
+}
+.card-footer {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 1rem;
+  color: #aaa;
+  font-size: 0.85rem;
+}
+
+/* --- Animation --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.blog-card {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+/* --- Responsiveness for Shuffle.js Grid --- */
+@media (min-width: 768px) {
+  .blog-grid-item {
+    width: calc(50% - 1.5rem); /* Two columns on tablets */
+  }
+}
+@media (min-width: 992px) {
+  .blog-grid-item {
+    width: calc(33.333% - 1.5rem); /* Three columns on desktop */
+  }
+}

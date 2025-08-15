@@ -1,0 +1,476 @@
+
+:root {
+  --primary-gold: #b18f64;
+  --primary-gold-dark: #9d7e4e;
+  --card-bg: #4b4b4b;
+  --light-bg: #f7f5f1;
+  --text-light: #ffffff;
+  --text-dark: #333333;
+  --font-primary: 'Segoe UI', sans-serif;
+  --font-heading: 'Lobster Two', cursive;
+  --font-script: 'Corinthia', cursive;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  color: var(--text-dark);
+  background-color: var(--text-light);
+}
+
+.gold-text {
+  color: var(--primary-gold);
+}
+
+.section-heading {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.corinthia-bold {
+  font-family: var(--font-script);
+  font-weight: 700;
+  font-size: 6rem;
+  line-height: 1.2;
+}
+
+
+/*--------------------------------------------------------------
+# Navbar
+--------------------------------------------------------------*/
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 60px;
+  background-color: rgba(0, 0, 0, 0.5);
+  transition: padding 0.3s ease;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 60px;
+}
+
+.brand-text h1 {
+  color: var(--text-light);
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.brand-text p {
+  color: var(--text-light);
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-top: -4px;
+  margin-bottom: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--primary-gold);
+}
+
+
+/*--------------------------------------------------------------
+# Hero Section
+--------------------------------------------------------------*/
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  padding: 60px 20px 0 20px;
+  max-width: 800px;
+  z-index: 5;
+  color: var(--text-light);
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.buttons button {
+  padding: 12px 25px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.buttons .discover {
+  background: transparent;
+  border: 2px solid var(--text-light);
+  color: var(--text-light);
+}
+
+.buttons .discover:hover {
+  background-color: var(--text-light);
+  color: var(--text-dark);
+}
+
+.buttons .video {
+  background: var(--text-light);
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buttons .video:hover {
+    background-color: var(--primary-gold);
+    color: var(--text-light);
+}
+
+/* Hero Carousel Arrows */
+#heroCarousel .carousel-control-prev,
+#heroCarousel .carousel-control-next {
+  width: 50px;
+  height: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--primary-gold);
+  border: none;
+  font-size: 2rem;
+  z-index: 10;
+  opacity: 0.7;
+  border-radius: 50%;
+  transition: opacity 0.3s ease;
+}
+#heroCarousel .carousel-control-prev:hover,
+#heroCarousel .carousel-control-next:hover {
+    opacity: 1;
+}
+
+#heroCarousel .carousel-control-prev { left: 20px; }
+#heroCarousel .carousel-control-next { right: 20px; }
+#heroCarousel i.hero-arrow { color: var(--text-light); font-weight: 900; }
+
+/*--------------------------------------------------------------
+# About Us Section
+--------------------------------------------------------------*/
+.portrait-img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  height: 100%;
+  min-height: 450px;
+}
+
+.carousel-card {
+  background-color: var(--light-bg);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: left;
+  height: 100%;
+  min-height: 450px;
+}
+
+.carousel-card h3 {
+  font-family: var(--font-heading);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+}
+.carousel-card h5 {
+    font-family: var(--font-heading);
+    font-weight: bold;
+    margin-top: 1.5rem;
+}
+.carousel-card p, .carousel-card strong {
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+#textCarousel .carousel-control-prev,
+#textCarousel .carousel-control-next {
+  width: 50px;
+  height: 50px;
+  background-color: var(--primary-gold);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  opacity: 0.8;
+}
+#textCarousel .carousel-control-prev { left: -25px; }
+#textCarousel .carousel-control-next { right: -25px; }
+#textCarousel .carousel-control-prev-icon,
+#textCarousel .carousel-control-next-icon { filter: invert(1); }
+
+/*--------------------------------------------------------------
+# Mission and Vision Section
+--------------------------------------------------------------*/
+.mission-vision-section {
+  background-color: #fafafa;
+}
+
+.mv-card {
+  background-color: var(--text-light);
+  border: 1px solid #ddd;
+  padding: 35px;
+  border-radius: 8px;
+  height: 100%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.mv-card h3 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--text-dark);
+  margin-bottom: 25px;
+}
+
+.mv-list-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  align-items: flex-start;
+}
+
+.mv-list-item .icon {
+  font-size: 20px;
+  color: var(--primary-gold);
+  margin-top: 5px;
+}
+
+.mv-list-item p {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+/*--------------------------------------------------------------
+# "How It Works" Card Grid
+--------------------------------------------------------------*/
+    .card-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 120px; /* Adjust this to control space between cards */
+      justify-content: center;
+    }
+
+    .custom-card-wrapper {
+      max-width: 320px;
+      width: 100%;
+      position: relative;
+      
+    }
+
+    .custom-card {
+      background-color: #4b4b4b;
+      color: #ffffff;
+      border-radius: 25px;
+      padding: 1.5rem;
+      min-height: 250px;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+      transition: all 0.3s ease;
+      box-shadow: 5px 7px 6px 0px rgb(0,0,0,0.2);
+          
+
+    }
+
+    .icon-circle {
+      position: absolute;
+      top: -75px;
+      right: -75px;
+      background-color: #b59461;
+      color: #ffffff;
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      transition: transform 0.4s ease;
+    }
+
+    .icon-circle i {
+      font-size: 80px;
+      transition: transform 0.4s ease;
+    }
+
+    /* Hover animation on card */
+    .custom-card-wrapper:hover .icon-circle i {
+      transform: translateY(-15px);
+    }
+
+    .read-more-btn {
+      background-color: #dbb17b;
+      border: none;
+      border-radius: 25px;
+      color: #ffffff;
+      font-weight: 500;
+      padding: 0.4rem 1.2rem;
+      margin-top: 1rem;
+      transition: all 0.3s ease;
+      font-size: 0.95rem;
+    }
+
+    .read-more-btn:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+
+.custom-card-wrapper:hover  h5{
+      color: #dbb17b;
+     
+    }
+
+    .card-text {
+      font-size: 0.95rem;
+      margin-bottom: 0;
+    }
+
+    .custom-card h5 {
+      font-size: 1.2rem;
+    }
+
+/*--------------------------------------------------------------
+# Stats Section
+--------------------------------------------------------------*/
+.stats-section {
+  background-color: #000000;
+  border-top-right-radius: 300px;
+  border-bottom-right-radius: 300px;
+  color: var(--primary-gold);
+  padding: 80px 0;
+}
+
+.stat-number {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: var(--text-light);
+}
+
+/*--------------------------------------------------------------
+# Responsive Media Queries
+--------------------------------------------------------------*/
+
+/* Large devices (desktops, less than 1200px) */
+@media (max-width: 1199.98px) {
+  .card-grid {
+      gap: 40px;
+  }
+}
+
+
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 25px;
+  }
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+  .corinthia-bold {
+      font-size: 5rem;
+  }
+  .stats-section {
+      border-radius: 0;
+      padding: 60px 20px;
+  }
+  .about-container {
+      padding-top: 0 !important;
+  }
+}
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+  #textCarousel .carousel-control-prev,
+  #textCarousel .carousel-control-next {
+    display: none; /* Hide controls on mobile for cleaner look */
+  }
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .hero-content p {
+      font-size: 1rem;
+  }
+  .section-heading {
+      font-size: 2.2rem;
+  }
+   .corinthia-bold {
+      font-size: 4rem;
+  }
+  .stat-number {
+      font-size: 2.5rem;
+  }
+  .stat-label {
+      font-size: 1rem;
+  }
+  .card-grid {
+      gap: 80px; /* Increase gap for stacking cards */
+  }
+}

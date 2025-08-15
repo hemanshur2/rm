@@ -1,0 +1,163 @@
+/* src/styles/blog.css */
+
+/* --- Theme variables from your attractive design --- */
+:root {
+  --bg: #ffffff;
+  --text: #333333;
+  --muted: #6e6e6e;
+  --accent: #dbb17b;
+  --card: #f8f8f8;
+  --radius: 12px;
+  --shadow: 0 8px 30px rgba(51,51,51,0.06);
+}
+
+/* --- General Layout & Section Headers --- */
+.blog-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+.section-header {
+  margin-bottom: 2rem;
+}
+.section-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text);
+}
+.section-header p {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* --- Blog Grid Layout --- */
+.blog-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  align-items: flex-start;
+}
+.posts {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* --- Blog Post Card Styling --- */
+.post-card {
+  display: flex;
+  gap: 1.5rem;
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  background: var(--card);
+  border: 1px solid rgba(0,0,0,0.04);
+  box-shadow: 0 6px 20px rgba(16,16,16,0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.post-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(16,16,16,0.08);
+}
+.post-thumb {
+  width: 180px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.post-meta {
+  display: flex;
+  gap: 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.post-body h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+.post-body p {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* --- Sidebar Styling --- */
+.sidebar {
+  position: sticky;
+  top: 100px; /* Adjust based on your sticky navbar height */
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+.sidebar h5 {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+.sidebar .tag {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(219,177,123,0.12);
+  color: var(--accent);
+  font-weight: 700;
+  margin: 0.25rem 0.25rem 0.25rem 0;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease;
+}
+.sidebar .tag:hover {
+  background-color: rgba(219,177,123,0.25);
+}
+.sidebar .newsletter-form input {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.06);
+  margin-bottom: 0.6rem;
+}
+.sidebar .newsletter-form button {
+  width: 100%;
+  background: var(--accent);
+  color: white;
+  padding: 0.7rem;
+  border-radius: 999px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(219,177,123,0.15);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.sidebar .newsletter-form button:hover {
+  background-color: #c9a473; /* Darker accent */
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .post-card {
+    flex-direction: column;
+  }
+  .post-thumb {
+    width: 100%;
+    height: 200px;
+  }
+  .section-header h2 {
+    font-size: 2rem;
+  }
+}

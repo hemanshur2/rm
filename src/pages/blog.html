@@ -1,0 +1,85 @@
+<!-- src/pages/blog.html -->
+
+<!-- Hero Banner -->
+<section class="blog-banner">
+  <h1>The Relax Mode Journal</h1>
+  <p>Your source for beauty tips, haircare inspiration, and the latest spa trends from our expert stylists.</p>
+</section>
+
+<!-- Main Blog Content -->
+<div class="container py-5">
+  <!-- Filter Controls -->
+  <div class="filter-controls">
+    <button type="button" class="filter-btn active-filter" data-group="all">All</button>
+    <button type="button" class="filter-btn" data-group="trends">Trends</button>
+    <button type="button" class="filter-btn" data-group="haircare">Hair Care</button>
+    <button type="button" class="filter-btn" data-group="skincare">Skincare</button>
+    <button type="button" class="filter-btn" data-group="business">Business</button>
+  </div>
+
+  <!-- Blog Grid for Shuffle.js -->
+  <div class="row g-4 my-shuffle-container">
+    <!-- Card 1 -->
+    <div class="col-12 col-md-6 col-lg-4 blog-grid-item" data-groups='["trends","haircare"]'>
+      <div class="blog-card">
+        <div class="card-image-container">
+          <img src="/src/assets/images/blog-colortrends.jpeg" alt="Vibrant hair color">
+        </div>
+        <div class="card-content">
+          <span class="card-category">Trends</span>
+          <h3 class="card-title">2025 Hair Color Trends You’ll See Everywhere</h3>
+          <p class="card-excerpt">From warm honey tones to soft dimensional balayage, discover the colors pros are excited about.</p>
+          <div class="card-footer">May 20, 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-12 col-md-6 col-lg-4 blog-grid-item" data-groups='["haircare"]'>
+      <div class="blog-card">
+        <div class="card-image-container">
+          <img src="/src/assets/images/blog-haircare.jpeg" alt="Healthy shiny hair">
+        </div>
+        <div class="card-content">
+          <span class="card-category">Hair Care</span>
+          <h3 class="card-title">10 Hacks for Shiny, Healthy Locks</h3>
+          <p class="card-excerpt">Practical daily habits you can follow, from salt-free rinses to the secrets of heat protection.</p>
+          <div class="card-footer">May 15, 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-12 col-md-6 col-lg-4 blog-grid-item" data-groups='["business"]'>
+      <div class="blog-card">
+        <div class="card-image-container">
+          <img src="/src/assets/images/blog-business.jpeg" alt="Modern salon interior">
+        </div>
+        <div class="card-content">
+          <span class="card-category">Business</span>
+          <h3 class="card-title">7 Proven Tactics to Reduce No-Shows</h3>
+          <p class="card-excerpt">Keep your schedule full with friendly reminder flows, deposit policies, and more.</p>
+          <div class="card-footer">May 10, 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-12 col-md-6 col-lg-4 blog-grid-item" data-groups='["skincare"]'>
+      <div class="blog-card">
+        <div class="card-image-container">
+          <img src="/src/assets/images/blog-skincare.jpeg" alt="Woman applying face cream">
+        </div>
+        <div class="card-content">
+          <span class="card-category">Skincare</span>
+          <h3 class="card-title">The Perfect Daily Skincare Routine</h3>
+          <p class="card-excerpt">Unlock radiant skin with our simple step-by-step guide for both morning and night.</p>
+          <div class="card-footer">April 28, 2025</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Add more cards here following the same structure -->
+
+  </div>
+</div>

@@ -1,0 +1,74 @@
+<!-- src/pages/blog.html -->
+<main class="blog-page-container">
+  <!-- Section Header -->
+  <div class="section-header">
+    <h2>From Our Journal</h2>
+    <p>Tips, trends, and behind-the-scenes stories from the world of beauty.</p>
+  </div>
+
+  <!-- Main Blog Grid -->
+  <div class="blog-grid">
+    <!-- Column for Posts -->
+    <div class="posts">
+      <!-- Post Card 1 -->
+      <article class="post-card" aria-labelledby="p1">
+        <div class="post-thumb"><img src="/src/assets/images/blog-haircare.jpeg" alt="Woman with healthy, shiny hair"></div>
+        <div class="post-body">
+          <div class="post-meta"><span>May 20, 2025</span><span>•</span><span>Hair Care</span></div>
+          <h4 id="p1">10 Simple Hacks for Shiny, Healthy Locks</h4>
+          <p>Practical daily habits your clients can follow — from salt-free rinses to the right shampoo cadence.</p>
+        </div>
+      </article>
+
+      <!-- Post Card 2 -->
+      <article class="post-card" aria-labelledby="p2">
+        <div class="post-thumb"><img src="/src/assets/images/blog-colortrends.jpeg" alt="Woman with vibrant balayage hair color"></div>
+        <div class="post-body">
+          <div class="post-meta"><span>Apr 9, 2025</span><span>•</span><span>Trends</span></div>
+          <h4 id="p2">2025 Hair Color Trends You’ll See Everywhere</h4>
+          <p>The color directions salon pros should be ready for, including warm honey tones and soft dimensional balayage.</p>
+        </div>
+      </article>
+
+      <!-- Post Card 3 -->
+      <article class="post-card" aria-labelledby="p3">
+        <div class="post-thumb"><img src="/src/assets/images/blog-business.jpeg" alt="Interior of a modern, clean salon"></div>
+        <div class="post-body">
+          <div class="post-meta"><span>Mar 18, 2025</span><span>•</span><span>Business</span></div>
+          <h4 id="p3">How to Reduce No-shows: 7 Proven Salon Tactics</h4>
+          <p>From automated reminder flows to deposit policies that reduce no-shows while keeping bookings friendly.</p>
+        </div>
+      </article>
+      
+      <!-- Post Card 4 -->
+      <article class="post-card" aria-labelledby="p4">
+        <div class="post-thumb"><img src="/src/assets/images/blog-skincare.jpeg" alt="Woman applying face cream in a mirror"></div>
+        <div class="post-body">
+          <div class="post-meta"><span>Feb 25, 2025</span><span>•</span><span>Skincare</span></div>
+          <h4 id="p4">The Perfect Daily Skincare Routine for Glowing Skin</h4>
+          <p>Unlock radiant skin with our step-by-step guide to a morning and night skincare regimen.</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- Column for Sidebar -->
+    <aside class="sidebar" aria-label="Blog categories and newsletter">
+      <h5>Categories</h5>
+      <div style="margin: 0.5rem 0 1.5rem;">
+        <span class="tag">Hair Care</span>
+        <span class="tag">Trends</span>
+        <span class="tag">Business</span>
+        <span class="tag">Styling</span>
+        <span class="tag">Skincare</span>
+      </div>
+
+      <h5>Newsletter</h5>
+      <p style="font-size: 0.9rem; color: var(--muted); margin: 0.5rem 0;">Get monthly tips and promotions delivered to your inbox.</p>
+      <form class="newsletter-form" onsubmit="alert('Thank you for subscribing!'); return false;">
+        <label for="email-sub" class="sr-only">Email address</label>
+        <input id="email-sub" type="email" required placeholder="Your email address">
+        <button type="submit">Subscribe</button>
+      </form>
+    </aside>
+  </div>
+</main>
